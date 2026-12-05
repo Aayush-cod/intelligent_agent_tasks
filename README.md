@@ -2,7 +2,7 @@
 ## Create and activate a virtual environment:
 python -m venv agent
 
-source venv/bin/activate        # macOS / Linux
+source agent/bin/activate      
 
 
 ## Install the dependencies: 
